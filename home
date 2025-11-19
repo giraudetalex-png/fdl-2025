@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Compteur Giraudet – Festival</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+    }
+
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: stretch;
+      background: #111;
+      color: #fff;
+    }
+
+    .app {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      max-width: 600px;       /* largeur max sur grands écrans */
+      min-height: 100%;       /* s’adapte au cadre ou à la fenêtre */
+      background: #111;
+    }
+
+    .header {
+      padding: 10px 12px;
+      text-align: center;
+      font-size: 18px;
+      background: #222;
+    }
+
+    .current-order {
+      font-size: 16px;
+      margin-top: 4px;
+      opacity: 0.85;
+    }
+
+    .grid {
+      flex: 1;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      grid-auto-rows: minmax(120px, 1fr);
+    }
+
+    .btn {
+      border: 1px solid #111;
+      font-size: clamp(18px, 3.5vw, 24px);
+      font-weight: 600;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px;
+      cursor: pointer;
+      user-select: none;
+      touch-action: manipulation;  /* pour éviter les gestuelles parasites sur mobile */
+      line-height: 1.2;
+    }
+
+    .btn span.count {
+      font-size: clamp(22px, 5vw, 30px);
+      margin-top: 6px;
+    }
+
+    .btn-formule {
+      background: #ffb347; /* orange pâle */
+    }
+
+    .btn-soupe {
+      background: #77dd77; /* vert */
+    }
+
+    .btn-
